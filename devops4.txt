@@ -1,0 +1,12 @@
+Login and Authentication:
+email:harshi@gmail.com
+password:*******
+Dashboard:
+Assignments,feedue
+Profile Management:
+name:Harshitha
+ID:499
+Department:computer science
+Contact:09998765544
+Attendence:
+monthly breakdown:85%
